@@ -1,6 +1,7 @@
 The primary goal of this project to provide full-text search for our web archives. To achieve this, the warc-indexer component is used to parse the (W)ARC files and, for each resource, it posts a record into one or more Apache Solr servers. We then use client facing tools that allow researchers to query the Solr index and explore the collections.
 
 * [[Quick Start]]
+* [[Overview]]
 * [Overview](#overview)
 * [[Roadmap]]
 * [[Features]]
@@ -8,7 +9,7 @@ The primary goal of this project to provide full-text search for our web archive
 * [[Configuration]]
 * [[Front-ends]]
 * [[Similar Systems]]
-* [IIPC Solr Workshop (Jan 2014)](#iipc-solr-training-event-jan-2014)
+* [IIPC Solr Workshop (Jan 2014)](#iipc-solr-training-workshop-jan-2014)
 
 Overview
 --------
@@ -24,7 +25,7 @@ For moderate collections, the stand-alone warc-indexer tool can be used to popul
 
 While search is the primary goal, the fact that we are going through and parsing every byte means that this is a good time to perform any other analysis or processing of interest. Therefore, we have been exploring a range of additional content properties to be exposed via the Solr index. These include format analysis (Apache Tika and DROID), some experimental preservation risk scanning, link extraction, metadata extraction, and so on (see [[Features]] for more details).
 
-IIPC Solr Training Event (Jan 2014)
+IIPC Solr Training Workshop (Jan 2014)
 -----------------------------------
 The schedule for this event is [here](https://docs.google.com/document/d/1f6ei9-am8z_bNLwKSCyhk99WjBUTJP7Kiy4L3hBku6E).
 
