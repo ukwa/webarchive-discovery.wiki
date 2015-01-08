@@ -1,5 +1,2 @@
 [[Home]]
-
-----
-
 [[Quick Start]]
