@@ -8,7 +8,7 @@ We use Jetty which comes with Solr. In the past we've used Apache Tomcat, mainly
 
 ### Maven
 
-Required to build the webarchive-discovery war-indexer code - not necessary for Solr.
+Maven is not a requirement for installing Solr, but is required for the building of the GitHub webarchive-discovery `warc-indexer` code.
 
 ### Individual CPU core and disk per shard
 
