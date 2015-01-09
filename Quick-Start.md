@@ -48,4 +48,4 @@ Which will populate the Solr index with a few resources from a snapshot of the E
 
 Querying Solr
 -------------
-At this point your Solr service should be running under port 8080 and the Mona Lisa data should have been indexed. The Solr UI at [http://localhost:8080/#/discovery] should look like 
+At this point your Solr service should be running under port 8080 and the Mona Lisa data should have been indexed. The Solr UI at [http://localhost:8080/#/discovery] should look like ![](https://github.com/ukwa/webarchive-discovery/blob/master/documentation/solr_discovery_overview.gif)
