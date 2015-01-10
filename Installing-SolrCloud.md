@@ -17,8 +17,9 @@ The amount of RAM available per Solr shard and available for the Operating Syste
 Also, as recently commented upon on the Solr mailing list (details at http://lucene.apache.org/solr/resources.html#community), on *nix systems it is best not to employ Transparent Huge Pages (THP). Information about how to disable Huge Pages can be found at http://oracle-base.com/articles/linux/configuring-huge-pages-for-oracle-on-linux-64.php. It should also be noted that some services, including `tuned` and `ktune` enable Huge Pages so care must be taken to not enable THP after disabling it via the boot configuration.
 
 ## Solr Installation
-* Untar Solr in /opt/ - /opt in RHEL is untouched by service updates so this directory is safe from accidental misconfiguration.
-* Rename the /opt/solr-(version) directory to just /opt/solr/ - helps simplify installation
+The installation of Solr is fairly simple:
+* Download a suitable distribution from http://lucene.apache.org/solr/mirrors-solr-latest-redir.html and uncompress to your installation of choice. As the British Library uses RHEL we install in /opt/ - /opt in RHEL is untouched by service updates so this directory is safe from accidental misconfiguration.
+* To simplify the installation process, rename the /opt/solr-(version) directory to just /opt/solr/
 
 Server changes
 * Create solr user if not already existing
@@ -30,7 +31,7 @@ Server changes
 We use three zookeeper VMs dedicated to each Solr index. Over time we've learnt that our network topology can have some effect to the zookeeper settings, but this is very network specific - it's worth reducing the default settings down to the lowest settings and observing the affect, which might help the recognition of future network caused issues.
 
 ## Solr Configuration
-We use RHEL so our services follow the typical RHEL /etc/sysconfig/ and /etc/init.d/ deployment approach (though this is entirely up to you/your environment.)
+As we use RHEL our services follow the typical RHEL /etc/sysconfig/ and /etc/init.d/ deployment approach (though this is entirely up to you/your environment.)
 
 Inside `/etc/sysconfig/solr` various environment variables are set:
 * node name
@@ -55,13 +56,8 @@ A significant benefit of installing into the directory /opt/solr/ and making con
 Generally the details that need amending per node are:
 * node name
 * port
-* log directory
+* log directory - preferably not on the same storage device as the Solr data, to eliminate contention of I/O
 * zookeeper settings
 * For first service: `-DzkRun`
 * For rest: `-DzkHost:localhost:9983`
 
-## Data Ingest using webarchive-discovery
-* Download the webarchive-discovery repo `git clone https://github.com/ukwa/webarchive-discovery.git`
-* Copy your Solr schema into `cp /opt/solrnode1/example/solr/collection1/conf/schema.xml src/main/solr/solr/discovery/conf/`
-* Build the warc-indexer `mvn clean install`
-* Ingest your data `java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8983/solr/collection1/ (full path warc.gz)`
