@@ -21,7 +21,7 @@ The schedule for this event is [here](https://docs.google.com/document/d/1f6ei9-
     * Setting up a test Solr service
     * Indexing your ARCs or WARCs
     * Browsing the results, basic queries, the schema browser, etc.
-* Using the Solr administration UI:
+* [[Using the Solr administration UI]]
     * [[Exploring the Analysers]]
 * [[Installing SolrCloud]] (towards a production environment)
 * Benchmarking and performance analysis
