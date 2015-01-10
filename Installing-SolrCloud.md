@@ -41,7 +41,7 @@ Inside `/etc/sysconfig/solr` various environment variables are set:
 * Java START_OPTS
 * zookeeper name:port,name:port etc
 * zookeeper timeout
-(The only value that changes per shard is the node name.)
+(The only value that changes per shard is the node name. Plus, it is preferable to not use the same storage device for the Solr data and for the service log, to eliminate contention of I/O.)
 
 `/opt/solr/example/solr/collection/conf/schema.xml` - add your particular fields of reference. Strongly suggest all unnecessary fields are removed.
 
@@ -56,7 +56,7 @@ A significant benefit of installing into the directory /opt/solr/ and making con
 Generally the details that need amending per node are:
 * node name
 * port
-* log directory - preferably not on the same storage device as the Solr data, to eliminate contention of I/O
+* log directory
 * zookeeper settings
 * For first service: `-DzkRun`
 * For rest: `-DzkHost:localhost:9983`
