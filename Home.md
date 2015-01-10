@@ -24,5 +24,4 @@ The schedule for this event is [here](https://docs.google.com/document/d/1f6ei9-
 * Using the Solr administration UI:
     * [[Exploring the Analysers]]
 * [[Installing SolrCloud]] (towards a production environment)
-* [[Indexing data using webarchive-discovery and Solr]]
 * Benchmarking and performance analysis
