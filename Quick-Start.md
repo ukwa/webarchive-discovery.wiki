@@ -52,3 +52,5 @@ At this point your Solr service should be running under port 8080 and the Mona L
 
 By selecting the Query action in the left hand column (highlighted in the image below) and then selecting the blue 'Execute Query' button, you can see the indexed data. Also highlighted is the number of documents found and the start position of the results. Finally, at the top of the image, the performed URL can be seen showing the settings that are used by default.
 ![](https://github.com/ukwa/webarchive-discovery/blob/master/documentation/solr_query.gif)
+
+See [[Using the Solr query UI]] for more information.
