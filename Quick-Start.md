@@ -1,6 +1,6 @@
 Pre-requisites
 --------------
-You will need git, Maven, and Oracle Java 7.
+You will need git, Maven 3 (Maven 2 will not work), and Oracle Java 7.
 
 Set-up
 ------
