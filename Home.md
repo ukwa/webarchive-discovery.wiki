@@ -2,9 +2,9 @@ The primary goal of this project to provide full-text search for our web archive
 
 * [[Quick Start]]
 * [[Overview]]
+* [[Source Code Project Structure]]
 * [[Roadmap]]
 * [[Features]]
-* [[Structure]]
 * [[Configuration]]
 * [[Front-ends]]
 * [[Similar Systems]]
