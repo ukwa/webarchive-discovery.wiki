@@ -34,7 +34,7 @@ In a spare terminal/shell:
     $ cd warc-solr-test-server
     $ mvn jetty:run-exploded
 
-This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/#/discovery](http://localhost:8080/#/discovery). For configuring a front-end client, the Solr endpoint is http://localhost:8080/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8080/discovery/select?q=*%3A*&wt=json&indent=true).
+This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/#/discovery](http://localhost:8080/#/discovery). For configuring a front-end client, the Solr endpoint is http://localhost:8080/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8080/discovery/select?q=*%3A*&wt=json&indent=true). Of course, right now, there will be no results as we've not indexed anything. Lets change that...
 
 Indexing a WARC file
 --------------------
