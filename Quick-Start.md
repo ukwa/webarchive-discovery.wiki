@@ -31,9 +31,7 @@ This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/
 Indexing a WARC file
 --------------------
 
-Go here: https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/
-
-And download: 
+Go [here](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/) to download [warc-indexer-2.0.1-SNAPSHOT-jar-with-dependencies.jar](warc-indexer-2.0.1-SNAPSHOT-jar-with-dependencies.jar),
 
 Or, alternatively, perform a full build (see below) to make your own snapshot.
 
