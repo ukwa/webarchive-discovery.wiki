@@ -31,11 +31,17 @@ This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/
 Indexing a WARC file
 --------------------
 
-Go [here](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/) to download [warc-indexer-2.0.1-SNAPSHOT-jar-with-dependencies.jar](warc-indexer-2.0.1-SNAPSHOT-jar-with-dependencies.jar),
+Go [here](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/) to download [warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar) and copy it into the webarchive-discovery folder. e.g.
+
+    $ curl -O https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar
 
 Or, alternatively, perform a full build (see below) to make your own snapshot.
 
-Then, in the original terminal:
+Then, run
+
+    $ java -jar warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8080/discovery/ warc-indexer/src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
+
+Or if you performed your own build:
 
     $ cd warc-indexer
     $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8080/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
