@@ -14,19 +14,9 @@ or, if ssh is a problem, via
 
     $ git clone https://github.com/ukwa/webarchive-discovery.git
 
-change into the root folder, 
+change into the root folder:
 
     $ cd webarchive-discovery
-
-and perform a full build:
-
-    $ mvn install
-
-If this is taking too long due to the tests, you can use
-
-    $ mvn install -DskipTests
-
-instead.
 
 Running the development Solr server
 -----------------------------------
@@ -41,7 +31,11 @@ This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/
 Indexing a WARC file
 --------------------
 
-In the original terminal:
+Download this: https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/
+
+Or, alternatively, perform a full build (see below) to make your own snapshot.
+
+Then, in the original terminal:
 
     $ cd warc-indexer
     $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8080/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
@@ -56,3 +50,16 @@ By selecting the Query action in the left hand column (highlighted in the image 
 ![](https://github.com/ukwa/webarchive-discovery/blob/master/documentation/solr_query.gif)
 
 See [[Using the Solr query UI]] for more information.
+
+Performing a full build
+-----------------------
+
+In webarchive-discovery, run:
+
+    $ mvn install
+
+If this is taking too long due to the tests, you can use
+
+    $ mvn install -DskipTests
+
+instead.
