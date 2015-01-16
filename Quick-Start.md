@@ -2,6 +2,8 @@ Pre-requisites
 --------------
 You will need git, Maven 3 (Maven 2 will not work), and Oracle Java 7.
 
+NOTE: Despite the name, this is not a very quick start, as the Maven build is quite large.
+
 Set-up
 ------
 Checkout this repository, 
