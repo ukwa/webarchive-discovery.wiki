@@ -2,6 +2,7 @@
      * The map-reduce version uses payload hashes to compensate for de-duplication of crawls.
  * Highly [[configurable|Configuration]].
  * Specific record or content types, or status codes, can be excluded from indexing.
+     * [[Excluding Resources From Indexing]]
  * Content Analysis:
      * Full-text and metadata extraction from a wide range of formats via Apache Tika.
      * Metadata fields include embedded author information, language detection.
