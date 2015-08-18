@@ -8,6 +8,7 @@ The primary goal of this project to provide full-text search for our web archive
 * [[Configuration]]
 * [[Front-ends]]
 * [[Similar Systems]]
+* [[Dataset Generation]]
 * [IIPC Solr Workshop (Jan 2014)](#iipc-solr-training-workshop-jan-2014)
 
 
