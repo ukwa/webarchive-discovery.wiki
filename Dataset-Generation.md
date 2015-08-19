@@ -15,14 +15,14 @@ where ```mdx_arcs_b``` is a list of the ARC and WARC files to process. The seque
 
 The time taken to process the six chunks is indicated here (although note that other tasks were running on the cluster at various times, hence the variability).
 
-| chunk | time | records | NULLs | Errors | HDFS bytes read | 
-|-------|------|---------|-------|-------|-------|
-| a     | 33hrs, 57mins,  1sec |   538,761,419 | 116,127,700 | 0  | 5,661,783,544,289 (5.66 TB) |
-| b     | 19hrs, 23mins,  6sec |   475,516,515 |  77,813,176 | 0  | 6,279,242,837,014 |
+| chunk | time | records | NULLs | Errors | HDFS bytes read | MDXSeq size | 
+|-------|------|---------|-------|-------|-------|-----| 
+| a     | 33hrs, 57mins,  1sec |   538,761,419 | 116,127,700 | 0  |  5,661,783,544,289 (5.66 TB) | 186,053,418,102 |
+| b     | 19hrs, 23mins,  6sec |   475,516,515 |  77,813,176 | 0  |  6,279,242,837,014 | 158,101,113,403 |
 | c     |  |  |  |  |  |
-| d     | 28hrs, 56mins, 11sec |   524,143,344 |  89,077,559 | 8  | 5,918,383,825,363 |
-| e     | 35hrs, 26mins, 40sec |   501,582,602 | 101,396,811 | 1  | 6,505,417,693,908 |
-| f     | 72hrs, 19mins, 35sec | 1,353,142,719 | 332,045,791 | 14 | 29,129,360,605,968 |
+| d     | 28hrs, 56mins, 11sec |   524,143,344 |  89,077,559 | 8  |  5,918,383,825,363 | 177,392,768,820 |
+| e     | 35hrs, 26mins, 40sec |   501,582,602 | 101,396,811 | 1  |  6,505,417,693,908 | 180,565,740,110 |
+| f     | 72hrs, 19mins, 35sec | 1,353,142,719 | 332,045,791 | 14 | 29,129,360,605,968 | 462,439,132,652 |
 
 
 Step 2 - merge the entire set of MDX sequence files 
