@@ -7,6 +7,12 @@ Breaking the whole 1996-2013 collection into 6 chunks (at least 86,000 ARCs or W
 
 It works by running the same indexer over the resources as we use in the Solr-indexing workflow, but rather than sending the data to Solr it is converted to a simple map of properties and stored in map-reduce-friendly sequence files. This provides a means for re-duplication to be carrier out, as the sequence files are sorted by the hash of the entity body.
 
+Invocation looked like this:
+
+    hadoop jar warc-hadoop-indexer/target/warc-hadoop-indexer-2.2.0-BETA-6-SNAPSHOT-job.jar uk.bl.wa.hadoop.mapreduce.mdx.WARCMDXGenerator -i mdx_arcs_b -o mdx-arcs-b
+
+where ```mdx_arcs_b``` is a list of the ARC and WARC files to process. The sequence files are then deposited in ```mdx-arcs-b```.
+
 | chunk | time | records | NULLs | Errors | HDFS bytes read | 
 |-------|------|---------|-------|-------|-------|
 | a     | 33hrs, 57mins,  1sec |   538,761,419 | 116,127,700 | 0  | 5,661,783,544,289 (5.66 TB) |
