@@ -28,6 +28,8 @@ Step 2 - merge the entire set of MDX sequence files
 
 Merging all into one set, sorted by hash, and re-duplicating revisit records.
 
+     hadoop jar warc-hadoop-indexer/target/warc-hadoop-indexer-2.2.0-BETA-6-SNAPSHOT-job.jar uk.bl.wa.hadoop.mapreduce.mdx.MDXSeqMerger -i mdx-arcs-ef-parts -o mdx-arcs-ef -r 50
+
 Note that when merging just chunks e and f (which are the only ones containing WARCs), there were 162,103,566 revisits out of 1,854,725,336 records, but 2,482,073 were unresolved!
 
 Step 3 - run statistic and sample generators over the merged MDX sequence files
