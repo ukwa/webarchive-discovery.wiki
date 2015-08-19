@@ -24,6 +24,7 @@ The time taken to process the six chunks is indicated here (although note that o
 | e     | 35hrs, 26mins, 40sec |   501,582,602 | 101,396,811 | 1  |  6,505,417,693,908 | 180,565,740,110 |
 | f     | 72hrs, 19mins, 35sec | 1,353,142,719 | 332,045,791 | 14 | 29,129,360,605,968 | 462,439,132,652 |
 
+So, the output is about 2-3% of the input.
 
 Step 2 - merge the entire set of MDX sequence files 
 ------------------------------------------------
