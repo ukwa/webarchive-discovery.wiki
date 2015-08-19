@@ -3,7 +3,9 @@ The warc-hadoop-indexer project also contains metadata extraction (MDX) tools th
 Step 1 - create metadata extractions for every resource
 ----------------------------------------------------
 
-Breaking the whole 1996-2013 collection into 6 chunks (at least 86,000 ARCs or WARCs per chunk), we then run the WARCMDXGenerator to create a set of MDX metadata objects stored as text in sequence files, sorted by entity-body hash.
+Breaking the whole 1996-2013 collection into 6 chunks (at least 86,000 ARCs or WARCs per chunk), we then run the WARCMDXGenerator to create a set of MDX metadata objects stored in a manner that allows further processing.
+
+It works by running the same indexer over the resources as we use in the Solr-indexing workflow, but rather than sending the data to Solr it is converted to a simple map of properties and stored in map-reduce-friendly sequence files. This provides a means for re-duplication to be carrier out, as the sequence files are sorted by the hash of the entity body.
 
 | chunk | time | records | NULLs | Errors | HDFS bytes read | 
 |-------|------|---------|-------|-------|-------|
