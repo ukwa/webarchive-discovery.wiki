@@ -1,6 +1,3 @@
-Dataset Generation
-==================
-
 The warc-hadoop-indexer project also contains metadata extraction (MDX) tools that can be applied as follows.
 
 Step 1 - create metadata extractions for every resource
