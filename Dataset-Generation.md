@@ -35,6 +35,23 @@ Merging all into one set, sorted by hash, and re-duplicating revisit records.
 
 Note that when merging just chunks e and f (which are the only ones containing WARCs), there were 162,103,566 revisits out of 1,854,725,336 records, but 2,482,073 were unresolved!
 
+for everything
+
+    hadoop jar warc-hadoop-indexer/target/warc-hadoop-indexer-2.2.0-BETA-6-SNAPSHOT-job.jar uk.bl.wa.hadoop.mapreduce.mdx.MDXSeqMerger -i mdx-a-f -o mdx-merged -r 50
+
+11hrs, 50mins, 39sec
+
+NUM_RESOLVED_REVISITS 	0 	159,621,493 	159,621,493
+NUM_REVISITS 	0 	162,103,566 	162,103,566
+NUM_RECORDS 	0 	3,932,860,344 	3,932,860,344
+NUM_UNRESOLVED_REVISITS 	0 	2,482,073 	2,482,073
+
+FILE_BYTES_READ 	1,379,467,889,493 	2,940,283,760,167 	4,319,751,649,660
+HDFS_BYTES_READ 	1,348,985,804,233 	0 	1,348,985,804,233
+FILE_BYTES_WRITTEN 	2,717,555,784,717 	2,940,286,352,547 	5,657,842,137,264
+HDFS_BYTES_WRITTEN 	0 	1,354,124,391,916 	1,354,124,391,916
+
+
 Step 3 - run statistic and sample generators over the merged MDX sequence files
 --------------------------------------------------------------------------
 
