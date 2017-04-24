@@ -28,20 +28,29 @@ In a spare terminal/shell:
 
 This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/#/discovery](http://localhost:8080/#/discovery). For configuring a front-end client, the Solr endpoint is http://localhost:8080/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8080/discovery/select?q=*%3A*&wt=json&indent=true). Of course, right now, there will be no results as we've not indexed anything. Lets change that...
 
+
+Performing a full build
+-----------------------
+
+In webarchive-discovery, run:
+
+    $ mvn install
+
+If this is taking too long due to the tests, you can use
+
+    $ mvn install -DskipTests
+
+instead.
+
+### Pre-built binaries ###
+
+Occasional snapshots of the production code are available [here](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/). However, the last snapshot is rather out of date, so pre-built binaries are not available right now. We'll make binaries available when things have settled down a bit.
+
+
 Indexing a WARC file
 --------------------
 
-Go [here](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/) to download [warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar](https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar) and copy it into the webarchive-discovery folder. e.g.
-
-    $ curl -O https://oss.sonatype.org/content/repositories/snapshots/uk/bl/wa/discovery/warc-indexer/2.0.1-SNAPSHOT/warc-indexer-2.0.1-20150116.110435-2-jar-with-dependencies.jar
-
-Or, alternatively, perform a full build (see below) to make your own snapshot.
-
-Then, run
-
-    $ java -jar warc-indexer-2.0.1-SNAPSHOT-jar-with-dependencies.jar  -s http://localhost:8080/discovery -t warc-indexer/src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
-
-Or if you performed your own build:
+To index a test WARC, run
 
     $ cd warc-indexer
     $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8080/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
@@ -57,15 +66,3 @@ By selecting the Query action in the left hand column (highlighted in the image 
 
 See [[Using the Solr query UI]] for more information.
 
-Performing a full build
------------------------
-
-In webarchive-discovery, run:
-
-    $ mvn install
-
-If this is taking too long due to the tests, you can use
-
-    $ mvn install -DskipTests
-
-instead.
