@@ -26,7 +26,14 @@ In a spare terminal/shell:
     $ cd warc-solr-test-server
     $ mvn jetty:run-exploded
 
-This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/#/discovery](http://localhost:8080/#/discovery). For configuring a front-end client, the Solr endpoint is http://localhost:8080/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8080/discovery/select?q=*%3A*&wt=json&indent=true). Of course, right now, there will be no results as we've not indexed anything. Lets change that...
+This will fire up a suitable Solr instance, with a UI at [http://localhost:8080/#/discovery](http://localhost:8080/#/discovery). 
+
+Note that if there have been schema changes, you will need to wipe and restart the test server, e.g.
+
+    $ mvn clean
+    $ mvn jetty:run-exploded
+
+For configuring a front-end client, the Solr endpoint is http://localhost:8080/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8080/discovery/select?q=*%3A*&wt=json&indent=true). Of course, right now, there will be no results as we've not indexed anything. Lets change that...
 
 
 Performing a full build
@@ -34,11 +41,11 @@ Performing a full build
 
 In webarchive-discovery, run:
 
-    $ mvn install
+    $ mvn clean install
 
 If this is taking too long due to the tests, you can use
 
-    $ mvn install -DskipTests
+    $ mvn clean install -DskipTests
 
 instead.
 
