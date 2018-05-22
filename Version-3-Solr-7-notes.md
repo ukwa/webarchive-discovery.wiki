@@ -26,21 +26,21 @@ If the limiting of fields is unacceptable, the schema can be updated to enable `
 
 ### New notable fields in 3.0-alpha
 
-* `exif\_location with geo-coordinates from images
-* `host\_surt` with the host name elements in reversed order using the [SURT](http://webarchivingbucket.com/techblog/?p=48) standard
+* `exif_location` with geo-coordinates from images
+* `host_surt` with the host name elements in reversed order using the [SURT](http://webarchivingbucket.com/techblog/?p=48) standard
 * `index_time` the index time for the document
 * `links_hosts_surts` outgoing links to hosts in SURT form
 * `links_images` links to images shown in HTML pages
 * `links_norm` outgoing links from HTML pages
 * `redirect_to_norm` HTTP 3xx redirect support
 * `status_code` the HTTP status code
-* `type` human readable type akin to `content\_type_norm`
+* `type` human readable type akin to `content_type_norm`
 * `url_norm` normalised and un-ambiguated version of the URL
 * `url_path` the path part of the url, sans-host
 * `url_search` human-query searchable variant of the URL
 * `warc_key_id` the ID specified in the WARC entry
 
-Please see the JavaDoc for the [webarchive-discovery pull #148 schema](https://github.com/netarchivesuite/webarchive-discovery/blob/acc57a599236cc2a56faf291c37d5b5f405e97a9/warc-indexer/src/main/solr/solr7/discovery/conf/schema.xml) for further details and examples of use for the different fields.
+Please see the JavaDoc for the [webarchive-discovery Solr 7 schema](https://github.com/ukwa/webarchive-discovery/blob/e5919f76df802fb356472ae1f7d058e5ae21068e/warc-indexer/src/main/solr/solr7/discovery/conf/schema.xml) for further details and examples of use for the different fields.
 
 ### Misc. gotchas
 
