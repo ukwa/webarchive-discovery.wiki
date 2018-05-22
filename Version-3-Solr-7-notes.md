@@ -2,7 +2,7 @@
 
 ## Overview
 
-At the Royal Danish Library, the [Solr 7 schema from webarchive-discovery 3.0-alpha](https://github.com/ukwa/webarchive-discovery/blob/e5919f76df802fb356472ae1f7d058e5ae21068e/warc-indexer/src/main/solr/solr/discovery/conf/schema.xml) was used in the beginning of 2018 for a full re-index of 24 billion web resources from the Danish Net Archive. The old index used the [Solr 4 schema from webarchive-discovery 2.0](https://github.com/ukwa/webarchive-discovery/blob/2.0.x-dev-branch/warc-indexer/src/main/solr/solr/discovery/conf/schema.xml). This document captures technical differences between 2.0 and 3.0-alpha as well as observations from the upgrade.
+At the Royal Danish Library, the [Solr 7 schema from webarchive-discovery 3.0-alpha](https://github.com/ukwa/webarchive-discovery/blob/8fa1192b71ffff9f0dede2de8f276f629693580c/warc-indexer/src/main/solr/solr7/discovery/conf/schema.xml) was used in the beginning of 2018 for a full re-index of 24 billion web resources from the Danish Net Archive. The old index used the [Solr 4 schema from webarchive-discovery 2.0](https://github.com/ukwa/webarchive-discovery/blob/2.0.x-dev-branch/warc-indexer/src/main/solr/solr/discovery/conf/schema.xml). This document captures technical differences between 2.0 and 3.0-alpha as well as observations from the upgrade.
 
 ## Search setup at the Royal Danish Library
 
