@@ -10,6 +10,7 @@ The primary goal of this project to provide full-text search for our web archive
 * [[Similar Systems]]
 * [[Dataset Generation]]
 * [IIPC Solr Workshop (Jan 2014)](#iipc-solr-training-workshop-jan-2014)
+* [[Version 3 Solr 7 notes]]
 
 
 IIPC Solr Training Workshop (Jan 2014)
