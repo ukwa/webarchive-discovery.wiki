@@ -28,6 +28,8 @@ If the limiting of fields is unacceptable, the schema can be updated to enable `
 
 A resource that has been de-duplicated in the harvester is represented with `record_type:revisit`. Unfortunately the WARC header `WARC-Refers-To` is not indexed in 3.0-alpha, so locating the real record instance for a revisited record is quite convoluted: `q=url:"<revisit_url>" AND hash:"<revisit_hash> NOT record_type:revisit"&rows=1&crawl_date:[* TO <revisit_date}&sort=crawl_date desc`.
 
+If `crawl_date` and HTTP-header information is not relevant for the task, the fairly heavy query above can be reduced to `q=url:"<revisit_url>" AND hash:"<revisit_hash> NOT record_type:revisit"&rows=1`. This will return any of the instances where the content matches the revisited record.
+
 ### New notable fields in 3.0-alpha
 
 * `exif_location` with geo-coordinates from images
