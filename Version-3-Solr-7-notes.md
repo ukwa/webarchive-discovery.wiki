@@ -24,7 +24,7 @@ _Recommendation:_ *Only request the fields that are to be used.*
 
 If the limiting of fields is unacceptable, the schema can be updated to enable `stored` to all `docValues`-fields. This will increase index size markedly (qualified guess: 10-30%) and require a full re-index.
 
-_Update 2018-07-03_: It seems that the DocValues impact on performance is caused by the way DocValues are represented in Solr 7. There is a non-trivial chance of improving DocValues performance considerably. Keep an eye on [LUCENE-8374](https://issues.apache.org/jira/browse/LUCENE-8374).
+_Update 2018-07-03_: It seems that the DocValues impact on performance is caused by the way DocValues are represented in Solr 7. There is a decent chance of improving DocValues performance considerably, without re-indexing. Keep an eye on [LUCENE-8374](https://issues.apache.org/jira/browse/LUCENE-8374).
 
 ### Revisit (de-duplication) support
 
