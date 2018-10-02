@@ -12,7 +12,5 @@ Hadoop Support
 
 User Interface
 --------------
- * [warc-discovery-shine](warc-discovery-shine): A very rough prototype web UI for browsing a Solr service that has been populated using this indexer.
-    * Has it's own git repo, and should be modified [there](https://github.com/ukwa/shine).
-    * Kept up to date via ```./update-shine.sh```
- * See [[Front ends]] for more information.
+
+The indexing tools do not come with a UI, but a number of different [[Front ends]] exist.
