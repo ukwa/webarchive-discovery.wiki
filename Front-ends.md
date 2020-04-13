@@ -4,7 +4,7 @@
  * You can use [Blacklight](http://projectblacklight.org/) (ruby), or better still [Warclight](https://github.com/archivesunleashed/warclight) which is an extension to Blacklight specifically for web archives. Warclight is also available as [a Docker container](https://hub.docker.com/r/ukwa/iipc-workshop-warclight/).
  * You can use [Drupal 8 + Search API Solr](https://www.drupal.org/project/search_api_solr).
  * You can use [Drupal 7 + Sarnia](https://drupal.org/project/sarnia) as a faceted browser (see the [Sarnia setup instructions](https://drupal.org/node/1379476) for details).
- * You could build a JavaScript UI (like [this one](https://github.com/HuygensING/solr-faceted-search-react)) that uses the Solr API (perhaps via a [proxy](https://github.com/evolvingweb/ajax-solr/wiki/Solr-proxies)).
+ * You could build a JavaScript UI (like [AJAX Solr](https://github.com/evolvingweb/ajax-solr) or [solr-faceted-search-react](https://github.com/HuygensING/solr-faceted-search-react)) that uses the Solr API (perhaps via a [proxy](https://github.com/evolvingweb/ajax-solr/wiki/Solr-proxies)).
  * You can set up [SolrDora](https://github.com/hectorcorrea/solrdora) (go).
  * You can use the [Carrot2 Workbench](http://download.carrot2.org/head/manual/index.html#section.getting-started.solr) to explore, cluster and visualise the contents of the index.
  * You could extend Solr's [VelocityResponseWriter](http://wiki.apache.org/solr/VelocityResponseWriter)
