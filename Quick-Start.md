@@ -48,6 +48,34 @@ Note that if there have been schema changes, you will need to wipe and create th
 
 For configuring a front-end client, the Solr endpoint is http://localhost:8983/discovery/select, e.g. [this query should return all results in JSON format](http://localhost:8983/discovery/select?q=*%3A*&wt=json&indent=true). Of course, right now, there will be no results as we've not indexed anything. Lets change that...
 
+Running the development Elastic server
+--------------------------------------
+
+The Elastic part is written for [Elasticsearch 7](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html), but may also usable for older versions (with minor modifications). You can start it with the provided docker-compose file. After checkout do the following steps in a shell
+
+    $ cd warc-indexer/src/main/elastic/
+    $ docker-compose up -d
+
+## Initalize the index
+
+To use the cluster you need to create an index. You can do it by calling 
+
+    $ curl -H 'Content-Type: application/json' -XPUT http://localhost:9200/warcdiscovery/  -d @schema.json
+
+this call creates the index with the schema.json which you can use with warcindexer.
+You can delete the index by calling
+
+    $ curl -XDELETE http://localhost:9200/warcdiscovery
+
+## Solr-schema ported to Elastic
+
+The Solr-schema was as close as possible ported to Elastic. There are just a few small differences:
+
+* default value "NOW" of index_time will be done by the warcindexer
+* default value "other" of content_type_norm will be done by the warcindexer
+* field content must be indexed, otherwise no position_increment_gap is possible in elastic
+* we only put ssdeep_hash_bs_* as dynamicField and skipped the institution-specific values, but these could be added easily 
+
 
 Performing a full build
 -----------------------
@@ -76,6 +104,10 @@ To index a test WARC, run
     $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8983/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
 
 Which will populate the Solr index with a few resources from a snapshot of the English Wikipedia page about the Mona Lisa.
+
+Use the following line if you want to populate the elastic index:
+
+    $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -e http://localhost:9200/warcdiscovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
 
 Querying Solr
 -------------
