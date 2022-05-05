@@ -1,6 +1,6 @@
  * Support both local command-line and Hadoop map-reduce execution.
      * The map-reduce version uses payload hashes to compensate for de-duplication of crawls.
- * Highly [[configurable|Configuration]].
+ * Highly [[configurable|Configuration]], and [[extensible|Adding your own analysis modules]].
  * Specific record or content types, or status codes, can be excluded from indexing.
      * [[Excluding Resources From Indexing]]
  * Content Analysis:
