@@ -1,6 +1,6 @@
 Pre-requisites
 --------------
-You will need git, Maven 3 (Maven 2 will not work), and Oracle Java 7.
+You will need git, Maven 3 (Maven 2 will not work), and Java JDK >= 8. Oracle Java or the OpenJDK version should work, but the full installation is needed as the `headless` versions will not work (depending on the content being process and the run-time configuration, see [#295](https://github.com/ukwa/webarchive-discovery/issues/295)).
 
 NOTE: Despite the name, this is not a *very* quick start, as the Maven build is quite large.
 
