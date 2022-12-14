@@ -72,7 +72,9 @@ Indexing a WARC file
 To index a test WARC, run
 
     $ cd warc-indexer
-    $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8983/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
+    $ java -jar target/warc-indexer-*-jar-with-dependencies.jar -s http://localhost:8983/solr/discovery/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz
+
+
 
 Which will populate the Solr index with a few resources from a snapshot of the English Wikipedia page about the Mona Lisa.
 
