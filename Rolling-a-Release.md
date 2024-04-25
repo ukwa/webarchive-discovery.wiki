@@ -4,9 +4,11 @@
 - Oracle JDK 8 (not compatible with later versions AFAICT)
 - Internet Access
 - GPG keys setup
-- Access to the release artefact package 'space'
+- Access to the release artefact package 'space', which is `uk.bl.wa.discovery` in this case.
 
-See [OSSRH Guide](https://central.sonatype.org/pages/ossrh-guide.html) for details.
+See [OSSRH Guide](https://central.sonatype.org/pages/ossrh-guide.html) for details, including the [documentation on setting up Maven to deploy to OSSRH](https://central.sonatype.org/publish/publish-maven/).
+
+
 
 ## Steps
 
